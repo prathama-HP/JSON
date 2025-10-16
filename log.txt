@@ -1,0 +1,3 @@
+INSERT INTO TutorialAppSchema.Computer
+    (Motherboard, HasWifi, HasLTE, ReleaseDate, Price, VideoCard)
+    VALUES (@Motherboard, @HasWifi, @HasLTE, @ReleaseDate, @Price, @VideoCard)
